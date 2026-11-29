@@ -1,6 +1,6 @@
 # Comparative study of federated adaptation strategies for remote-sensing change detection
 
-Supporting materials for the manuscript by Tian Jiang, Hao Wang, Yu Shi, Yuxiang Li, and Xintao Fu, prepared for submission to the *Journal of Applied Remote Sensing*.
+Supporting materials for the manuscript by Tian Jiang, Hao Wang, Yu Shi, Yuxiang Li, and Xintao Fu.
 
 ## Supporting materials
 
@@ -18,4 +18,4 @@ The numerical archive does not contain the complete training implementation, raw
 
 ## Version
 
-Materials prepared on 28 November 2026. Scientific text, reported results, and all 16 numerical-resource data files are retained from the supplied submission materials; author contact information and access information have been updated.
+Materials updated on 29 November 2026. Supplementary PDF, reported results, all 14 CSV file contents, and source_identity.json are unchanged. Numerical filenames and administrative metadata have been normalized; export_index.json and the archive documentation use the current filenames.
