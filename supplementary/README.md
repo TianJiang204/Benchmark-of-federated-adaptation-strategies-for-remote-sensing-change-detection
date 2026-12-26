@@ -1,5 +1,7 @@
 # Supporting materials
 
+Benchmark of federated adaptation strategies for remote-sensing change detection
+
 | File | Article name | Contents |
 |---|---|---|
 | [ESM_1.pdf](ESM_1.pdf) | Online Resource 1 | Supplementary information, Sections S1–S6 |

@@ -1,4 +1,4 @@
-# Comparative study of federated adaptation strategies for remote-sensing change detection
+# Benchmark of federated adaptation strategies for remote-sensing change detection
 
 Supporting materials for the manuscript by Tian Jiang, Hao Wang, Yu Shi, Yuxiang Li, and Xintao Fu.
 
@@ -12,10 +12,10 @@ These resources are hosted by the authors. Their presence does not imply that th
 
 ## Implementation status
 
-The implementation and associated release materials will be added to https://github.com/TianJiang204/Comparative-study-of-federated-adaptation-strategies-for-remote-sensing-change-detection in a future update.
+The implementation and associated release materials will be added to https://github.com/TianJiang204/Benchmark-of-federated-adaptation-strategies-for-remote-sensing-change-detection in a future update.
 
 The numerical archive does not contain the complete training implementation, raw imagery, model checkpoints, image-level predictions, or complete training histories. Public source-dataset links and the study's reproducibility boundaries are documented in Online Resource 1 and in the archive README.
 
 ## Version
 
-Materials updated on 29 November 2026. Supplementary PDF, reported results, all 14 CSV file contents, and source_identity.json are unchanged. Numerical filenames and administrative metadata have been normalized; export_index.json and the archive documentation use the current filenames.
+Article-title and repository-link metadata updated on 26 December 2026. The supplementary PDF title and links have been synchronized. The 14 numerical CSV files, export_index.json and source_identity.json are retained byte-for-byte from the existing public archive. The archive README and article-title metadata have been updated, and file checksums have been refreshed.
